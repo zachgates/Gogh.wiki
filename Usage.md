@@ -1,6 +1,4 @@
-# Usage
-
-## Command-Line Interface
+# Command-Line Interface
 
 Run a Gogh program from the command-line like this:
 
@@ -8,9 +6,9 @@ Run a Gogh program from the command-line like this:
 ./gogh [flags] [code|path] [input]
 ```
 
-## Flags
+# Flags
 
-### Program flags
+## Program flags
 
 Flag|Description
 ----|-----------
@@ -18,7 +16,7 @@ Flag|Description
 `o`|Implicit output of the TOS on clean exit of the program.
 `n`|Implicit trailing newline.
 
-### Input Flags
+## Input Flags
 
 Flag|Description
 ----|-----------
@@ -27,7 +25,7 @@ Flag|Description
 `i`|Input initializes as an integer.
 `d`|Input initializes as a floating point decimal.
 
-## Input
+# Input
 
 Type|Usage
 ----|-----
