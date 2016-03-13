@@ -1,4 +1,6 @@
-Gogh is an [esoteric], [stack-oriented] programming language; written in [Python 3.4]. The name is an allusion to [Vincent van Gogh], meant to suggest that the language is a work of art. Gogh consists of 256 distinct operations, each signified by a distinct character (see the [code page]).
+Gogh is an [esoteric], [stack-oriented] programming language; written in [Python 3.4]. The name is an allusion to [Vincent van Gogh], meant to suggest that the language is a work of art.
+
+Gogh consists of 256 distinct operations, each signified by a distinct character (see the [code page]).
 
   [code page]: Code-Page
   [esoteric]: http://www.merriam-webster.com/dictionary/esoteric
