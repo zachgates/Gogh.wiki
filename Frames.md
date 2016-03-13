@@ -1,5 +1,3 @@
-# Frames
-
 Frames are Gogh's built-in functions.
 
 Symbol|Arity|Function|Note
