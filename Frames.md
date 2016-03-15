@@ -15,6 +15,7 @@ Notation|Function|Note
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 ` `|0|No-op
+
 `¤`|0|Empty the stack.
 `¦`|2|Swap the TOS and STOS.
 `©`|1|Copy the `n`th-from-top stack element.|Needs at least `n+1` elements on the stack. `n` defaults to `0` if the TOS is not an integer.
