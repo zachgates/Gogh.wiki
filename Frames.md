@@ -20,6 +20,6 @@ Symbol|Arity|Function|Note
 `/`|2|Divide the STOS by the TOS.
 `"`|0|Begin a string literal matching the regular expression `"[^"]+"`
 `0-9`|0|Parts of an integer literal.
-`.`|0|Part of a float.|A float will match the regular expression `(\d+)?\.\d+`. A single decimal will evaluate to `0`.
+`.`|0|Part of a float.|A float will match the regular expression `(\d+)?\.\d+`. A single decimal will evaluate to `0`, while `1...5` will evaluate to `1.005`.
 
 <sup>TOS: top stack element</sup><br><sup>STOS: second-from-top stack element</sup>
