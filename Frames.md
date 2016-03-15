@@ -7,8 +7,8 @@ Notation|Function|Note
 `""`|A string literal.|All strings match the regular expression `"[^"]+"`
 `0-9`|Parts of an integer literal.
 `.`|Part of a float.|A float will match the regular expression `(\d+)?\.([\d.]+)?`. A single decimal will evaluate to `0`, while `1...5` will evaluate to `1.005`.
-`{}`|A code block.
-`“”`|A comment.
+`{}`|A code block.|Blocks match the regular expression `{[^}]+}`.
+`“”`|A comment.|Comments match the regular expression `“[^”]+”`.
 
 ### Stack Operations
 
