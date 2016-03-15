@@ -23,5 +23,6 @@ Symbol|Arity|Function|Note
 `.`|0|Part of a float.|A float will match the regular expression `(\d+)?\.([\d.]+)?`. A single decimal will evaluate to `0`, while `1...5` will evaluate to `1.005`.
 `{}`|0|A code block.
 `^`|1|Negate the TOS.
+`p`|2|Push the STOS to the power of the TOS.|Defaults to 2, if the TOS is not a number.
 
 <sup>TOS: top stack element</sup><br><sup>STOS: second-from-top stack element</sup>
