@@ -10,6 +10,8 @@ Notation|Function|Note
 `{}`|A code block.
 `“”`|A comment.
 
+### Frames
+
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 ` `|0|No-op
