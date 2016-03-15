@@ -18,7 +18,6 @@ Symbol|Arity|Function|Note
 `-`|2|Subtract the TOS from the STOS.
 `*`|2|Multiply the STOS by the TOS.
 `/`|2|Divide the STOS by the TOS.
-`'`|0|Begin a string literal matching the regular expression `'[^']+'`
 `"`|0|Begin a string literal matching the regular expression `"[^"]+"`
 `0-9`|0|Parts of an integer literal.
 `.`|0|Part of a float.|A float will match the regular expression `(\d+)?\.\d+`. A single decimal will evaluate to `0`.
