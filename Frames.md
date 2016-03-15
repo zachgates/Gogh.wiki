@@ -10,12 +10,11 @@ Notation|Function|Note
 `{}`|A code block.
 `“”`|A comment.
 
-### Frames
+### Stack Operations
 
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 ` `|0|No-op
-
 `¤`|0|Empty the stack.
 `¦`|2|Swap the TOS and STOS.
 `©`|1|Copy the `n`th-from-top stack element.|Needs at least `n+1` elements on the stack. `n` defaults to `0` if the TOS is not an integer.
@@ -24,9 +23,19 @@ Symbol|Arity|Function|Note
 `÷`|1|Duplicate the TOS.
 `«`|1|Rotate the stack `n` elements leftward.|`n` defaults to 1 if the TOS is not an integer.
 `»`|1|Rotate the stack `n` elements rightward.|`n` defaults to 1 if the TOS is not an integer.
+
+### Conversion Operations
+
+Symbol|Arity|Function|Note
+------|-----|--------|----
 `s`|1|Convert the TOS to a string.
 `n`|1|Convert the TOS to a number.|Distinction between decimal and integer is made internally.
 `a`|1|Convert the TOS to an array.
+
+### Arithmetic Operations
+
+Symbol|Arity|Function|Note
+------|-----|--------|----
 `+`|2|Add the TOS to the STOS.
 `-`|2|Subtract the TOS from the STOS.
 `*`|2|Multiply the STOS by the TOS.
