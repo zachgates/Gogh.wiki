@@ -10,12 +10,20 @@ Notation|Function|Note
 `{}`|A code block.|Blocks match the regular expression `{[^}]+}`.
 `“”`|A comment.|Comments match the regular expression `“[^”]+”`.
 
+### I/O Operations
+Symbol|Arity|Function|Note
+------|-----|--------|----
+`¡`|1|Output the TOS and exit the program.
+`'`|1|Output the TOS.
+`Ƥ`|1|Print the TOS.|Includes a trailing newline.
+
 ### Stack Operations
 
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 ` `|0|No-op
 `¤`|0|Empty the stack.
+`$`|0|Reverse the stack.
 `¦`|2|Swap the TOS and STOS.
 `©`|1|Copy the `n`th-from-top stack element.|Needs at least `n+1` elements on the stack. `n` defaults to `0` if the TOS is not an integer.
 `®`|3|Rotate the top 3 stack elements leftward.
@@ -55,6 +63,11 @@ Symbol|Arity|Function|Note
 `^`|1|Negate the TOS.
 `p`|2|Push the STOS to the power of the TOS.|Defaults to 2, if the TOS is not a number.
 `r`|2|Push the TOSth root of the STOS.|Defaults to 2, if the TOS is not a number.
+
+### Array Operations
+Symbol|Arity|Function|Note
+------|-----|--------|----
+`R`|1|Reverse the TOS.|Works on all types.
 
 ### Loops
 
