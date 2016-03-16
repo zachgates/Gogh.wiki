@@ -31,6 +31,8 @@ Symbol|Arity|Function|Note
 `?`|2|Constructive if-statement.|Reads: `if STOS: pass, else: pop tos`
 `¿`|2|Destructive if-statement.|Reads: `if STOS: pop STOS, else: pop TOS & STOS`
 `!`|1|Logical not.
+`x`|1|Execute the TOS.|The TOS must be a code block.
+`@`|3|Conditional execution.|Reads: `if TOS: exec TTOS, else: exec STOS`. Arguments must be supplied as `Code, Code, Object`
 
 ### Conversion Operations
 
@@ -59,4 +61,8 @@ Symbol|Arity|Function|Note
 ------|-----|--------|----
 `Ø`|0|Infinitely loop all code before this operator.
 
-<sup>TOS: top stack element</sup><br><sup>STOS: second-from-top stack element</sup>
+<sup>TOS: top stack element</sup>
+<br>
+<sup>STOS: second-from-top stack element</sup>
+<br>
+<sup>TTOS: third-from-top stack element</sup>
