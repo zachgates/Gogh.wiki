@@ -24,6 +24,13 @@ Symbol|Arity|Function|Note
 `«`|1|Rotate the stack `n` elements leftward.|`n` defaults to 1 if the TOS is not an integer.
 `»`|1|Rotate the stack `n` elements rightward.|`n` defaults to 1 if the TOS is not an integer.
 
+### Control Operations
+
+Symbol|Arity|Function|Note
+------|-----|--------|----
+`?`|2|Constructive if-statement.|Reads: `if STOS: pass, else: pop tos`
+`¿`|2|Destructive if-statement.|Reads: `if STOS: pop STOS, else: pop TOS & STOS`
+
 ### Conversion Operations
 
 Symbol|Arity|Function|Note
