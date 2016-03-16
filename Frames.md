@@ -60,9 +60,3 @@ Symbol|Arity|Function|Note
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 `Ø`|0|Infinitely loop all code before this operator.
-
-<sup>TOS: top stack element</sup>
-<br>
-<sup>STOS: second-from-top stack element</sup>
-<br>
-<sup>TTOS: third-from-top stack element</sup>
