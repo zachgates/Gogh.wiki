@@ -30,6 +30,7 @@ Symbol|Arity|Function|Note
 ------|-----|--------|----
 `?`|2|Constructive if-statement.|Reads: `if STOS: pass, else: pop tos`
 `¿`|2|Destructive if-statement.|Reads: `if STOS: pop STOS, else: pop TOS & STOS`
+`!`|1|Logical not.
 
 ### Conversion Operations
 
