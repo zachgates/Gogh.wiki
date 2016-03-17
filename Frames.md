@@ -26,11 +26,13 @@ Symbol|Arity|Function|Note
 `$`|0|Reverse the stack.
 `¦`|2|Swap the TOS and STOS.
 `©`|1|Copy the `n`th-from-top stack element.|Needs at least `n+1` elements on the stack. `n` defaults to `0` if the TOS is not an integer.
+`¢`|1|Push the top `n` stack elements back to the stack.|Needs at least `n` elements on the stack. `n` defaults to `1` if the TOS is not an integer.
 `®`|3|Rotate the top 3 stack elements leftward.
 `×`|1|Discard the TOS.
 `÷`|1|Duplicate the TOS.
 `«`|1|Rotate the stack `n` elements leftward.|`n` defaults to 1 if the TOS is not an integer.
 `»`|1|Rotate the stack `n` elements rightward.|`n` defaults to 1 if the TOS is not an integer.
+`þ`|0|Wrap the stack in an array, leaving that array solely on the stack.
 
 ### Control Operations
 
@@ -40,7 +42,7 @@ Symbol|Arity|Function|Note
 `¿`|2|Destructive if-statement.|Reads: `if STOS: pop STOS, else: pop TOS & STOS`
 `!`|1|Logical not.
 `x`|1|Execute the TOS.|The TOS must be a code block.
-`ẋ`|2|Execute the TOS in a new stack, with the STOS as the input.
+`ẋ`|2|Execute the TOS as a new program, with the STOS as the input.
 `:`|2|Conditional execution|Reads: `if TOS: exec STOS, else pass`. Arguments must be supplied as `Code, Object`.
 `@`|3|Conditional execution.|Reads: `if TOS: exec TTOS, else: exec STOS`. Arguments must be supplied as `Code, Code, Object`.
 
@@ -69,6 +71,7 @@ Symbol|Arity|Function|Note
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 `R`|1|Reverse the TOS.|Works on all types.
+`S`|2|Split the STOS at the TOS.|Works on all types.
 
 ### Loops
 
