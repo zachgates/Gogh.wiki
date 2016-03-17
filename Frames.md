@@ -55,6 +55,7 @@ Symbol|Arity|Function|Note
 `a`|1|Convert the TOS to an array.|If the TOS is an integer. This will make a range `[0, TOS)`.
 
 ### Arithmetic Operations
+Works on all types unless noted otherwise.
 
 Symbol|Arity|Function|Note
 ------|-----|--------|----
@@ -66,6 +67,8 @@ Symbol|Arity|Function|Note
 `^`|1|Negate the TOS.
 `p`|2|Push the STOS to the power of the TOS.|Defaults to 2, if the TOS is not a number.
 `r`|2|Push the TOSth root of the STOS.|Defaults to 2, if the TOS is not a number.
+`²`|1|Square the TOS.
+`³`|1|Cube the TOS.
 
 ### Array Operations
 Works on all types unless noted otherwise.
@@ -89,8 +92,6 @@ Symbol|Function|Note
 ------|--------|----
 `°`|Pushes two zeroes to the stack.
 `¹`|Pushes two ones to the stack.
-`²`|Pushes `10` to the stack.
-`³`|Pushes `100` to the stack.
 
 # Various Operations
 
