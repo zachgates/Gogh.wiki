@@ -42,7 +42,7 @@ Symbol|Arity|Function|Note
 `¿`|2|Destructive if-statement.|Reads: `if STOS: pop STOS, else: pop TOS & STOS`
 `!`|1|Logical not.
 `x`|1|Execute the TOS.|The TOS must be a code block.
-`ẋ`|2|Execute the TOS as a new program, with the STOS as the input.
+`ẋ`|2|Execute the TOS as a new program, with the STOS as the input.|The TOS must be a code block.
 `:`|2|Conditional execution|Reads: `if TOS: exec STOS, else pass`. Arguments must be supplied as `Code, Object`.
 `@`|3|Conditional execution.|Reads: `if TOS: exec TTOS, else: exec STOS`. Arguments must be supplied as `Code, Code, Object`.
 
