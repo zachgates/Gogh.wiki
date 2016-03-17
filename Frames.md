@@ -75,6 +75,7 @@ Symbol|Arity|Function|Note
 `R`|1|Reverse the TOS.
 `S`|2|Split the STOS at the TOS.
 `J`|2|Join the STOS with the TOS as the delimiter.
+`D`|1|Dump the TOS to the stack.
 
 ### Loops
 
