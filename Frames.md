@@ -82,3 +82,12 @@ Symbol|Arity|Function|Note
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 `Ø`|0|Infinitely loop all code before this operator.
+
+### Pre-initialized Variables
+
+Symbol|Function|Note
+------|--------|----
+`°`|Pushes two zeroes to the stack.
+`¹`|Pushes two ones to the stack.
+`²`|Pushes `10` to the stack.
+`³`|Pushes `100` to the stack.
