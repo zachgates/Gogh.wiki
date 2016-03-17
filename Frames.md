@@ -67,11 +67,12 @@ Symbol|Arity|Function|Note
 `p`|2|Push the STOS to the power of the TOS.|Defaults to 2, if the TOS is not a number.
 `r`|2|Push the TOSth root of the STOS.|Defaults to 2, if the TOS is not a number.
 
-### Array Operations
+### Array Operations (works on all types unless noted otherwise)
 Symbol|Arity|Function|Note
 ------|-----|--------|----
-`R`|1|Reverse the TOS.|Works on all types.
-`S`|2|Split the STOS at the TOS.|Works on all types.
+`R`|1|Reverse the TOS.
+`S`|2|Split the STOS at the TOS.
+`J`|2|Join the STOS with the TOS as the delimiter.
 
 ### Loops
 
