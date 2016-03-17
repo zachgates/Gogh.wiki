@@ -52,7 +52,7 @@ Symbol|Arity|Function|Note
 ------|-----|--------|----
 `s`|1|Convert the TOS to a string.
 `n`|1|Convert the TOS to a number.|Distinction between decimal and integer is made internally.
-`a`|1|Convert the TOS to an array.
+`a`|1|Convert the TOS to an array.|If the TOS is an integer. This will make a range `[0, TOS)`
 
 ### Arithmetic Operations
 
