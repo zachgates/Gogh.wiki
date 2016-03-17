@@ -67,7 +67,7 @@ Symbol|Arity|Function|Note
 `p`|2|Push the STOS to the power of the TOS.|Defaults to 2, if the TOS is not a number.
 `r`|2|Push the TOSth root of the STOS.|Defaults to 2, if the TOS is not a number.
 
-### Array Operations (works on all types unless noted otherwise)
+### Array Operations <sup>(works on all types unless noted otherwise)</sup>
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 `R`|1|Reverse the TOS.
