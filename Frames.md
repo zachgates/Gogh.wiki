@@ -52,7 +52,7 @@ Symbol|Arity|Function|Note
 ------|-----|--------|----
 `s`|1|Convert the TOS to a string.
 `n`|1|Convert the TOS to a number.|Distinction between decimal and integer is made internally.
-`a`|1|Convert the TOS to an array.|If the TOS is an integer. This will make a range `[0, TOS)`
+`a`|1|Convert the TOS to an array.|If the TOS is an integer. This will make a range `[0, TOS)`.
 
 ### Arithmetic Operations
 
@@ -91,3 +91,9 @@ Symbol|Function|Note
 `¹`|Pushes two ones to the stack.
 `²`|Pushes `10` to the stack.
 `³`|Pushes `100` to the stack.
+
+# Various Operations
+
+Symbol|Arity|Function|Note
+------|-----|--------|----
+`F`|1|Push an array of the first `n` fibonacci numbers.
