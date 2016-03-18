@@ -84,6 +84,7 @@ Symbol|Arity|Function|Note
 `J`|2|Join the STOS with the TOS as the delimiter.
 `D`|1|Dump the TOS to the stack.
 `G`|1|Push a range of 1 to the TOS (inclusive).
+`T`|1|Sort the TOS.|Works on strings and arrays.
 `æ`|1|Push whether every element in the TOS is truthy.
 `Æ`|1|Push whether any element in the TOS is truthy.
 
