@@ -87,6 +87,7 @@ Symbol|Arity|Function|Note
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 `Ø`|0|Infinitely loop all code before this operator.
+`m`|2|Map the TOS to the STOS.
 `Q`|2|Find the `nth` element where the executed code block returns true.
 
 ### Pre-initialized Variables
