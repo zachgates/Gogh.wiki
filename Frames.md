@@ -70,6 +70,7 @@ Symbol|Arity|Function|Note
 `=`|2|Push whether the STOS is equal to the TOS.
 `p`|2|Push the STOS to the power of the TOS.|Defaults to 2, if the TOS is not a number.
 `r`|2|Push the TOSth root of the STOS.|Defaults to 2, if the TOS is not a number.
+`e`|1|Push the primality of the TOS.
 `²`|1|Square the TOS.
 `³`|1|Cube the TOS.
 
@@ -82,6 +83,7 @@ Symbol|Arity|Function|Note
 `S`|2|Split the STOS at the TOS.
 `J`|2|Join the STOS with the TOS as the delimiter.
 `D`|1|Dump the TOS to the stack.
+`G`|1|Push a range of 1 to the TOS (inclusive).
 `æ`|1|Push whether every element in the TOS is truthy.
 `Æ`|1|Push whether any element in the TOS is truthy.
 
