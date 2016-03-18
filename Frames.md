@@ -79,12 +79,15 @@ Symbol|Arity|Function|Note
 `S`|2|Split the STOS at the TOS.
 `J`|2|Join the STOS with the TOS as the delimiter.
 `D`|1|Dump the TOS to the stack.
+`æ`|1|Push whether every element in the TOS is truthy.
+`Æ`|1|Push whether any element in the TOS is truthy.
 
 ### Loops
 
 Symbol|Arity|Function|Note
 ------|-----|--------|----
 `Ø`|0|Infinitely loop all code before this operator.
+`Q`|2|Find the `nth` element where the executed code block returns true.
 
 ### Pre-initialized Variables
 
