@@ -65,6 +65,9 @@ Symbol|Arity|Function|Note
 `/`|2|Divide the STOS by the TOS.
 `%`|2|Modulo the STOS by the TOS.
 `^`|1|Negate the TOS.
+`<`|2|Push whether the STOS is less than the TOS.
+`>`|2|Push whether the STOS is greater than the TOS.
+`=`|2|Push whether the STOS is equal to the TOS.
 `p`|2|Push the STOS to the power of the TOS.|Defaults to 2, if the TOS is not a number.
 `r`|2|Push the TOSth root of the STOS.|Defaults to 2, if the TOS is not a number.
 `²`|1|Square the TOS.
